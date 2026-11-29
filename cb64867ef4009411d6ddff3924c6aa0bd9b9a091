@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2883204d_439906b6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000009
+      },
+      "writtenOn": "2026-11-29T15:35:10Z",
+      "side": 1,
+      "message": "repo_init_argsでブランチを指定しないと複数ブランチ存在した際に選べなくなってしまうため、lineage_versionをwitaqua_versionにし、PRODUCT_VERSION_MAJOR.PRODUCT_VERSION_MINORにした方がよいです",
+      "revId": "cb64867ef4009411d6ddff3924c6aa0bd9b9a091",
+      "serverId": "5a06c6fe-ecb2-400e-bcbd-78c9ba895894"
+    }
+  ]
+}
